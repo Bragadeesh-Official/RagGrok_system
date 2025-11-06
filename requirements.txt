@@ -1,0 +1,11 @@
+langchain>=0.2
+langchain-community>=0.2
+langchain-huggingface>=0.1
+langchain-text-splitters>=0.2
+sentence-transformers
+pypdf
+faiss-cpu
+# If faiss-cpu gives trouble on Windows, try:
+# faiss-cpu==1.7.4
+# Or switch to Chroma:
+# chromadb
